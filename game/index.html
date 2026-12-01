@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Glowtide — Keeper of the Last Lantern</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #070b1a; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap { position: relative; width: min(96vw, 960px); }
+  canvas {
+    display: block; width: 100%; height: auto; border-radius: 10px;
+    background: #0a1030; box-shadow: 0 0 60px rgba(64, 110, 255, 0.25);
+    cursor: crosshair; outline: none;
+  }
+  #hint {
+    color: #8fa3d9; font-size: 12px; text-align: center;
+    margin-top: 8px; letter-spacing: 0.4px;
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="640" tabindex="0"></canvas>
+    <div id="hint">Move: &larr; &rarr; or mouse &nbsp;·&nbsp; Flare: Space or click &nbsp;·&nbsp; Pause: P &nbsp;·&nbsp; Mute: M &nbsp;·&nbsp; Restart: R</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
